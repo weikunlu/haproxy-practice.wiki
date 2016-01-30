@@ -5,6 +5,8 @@ start with docker at project root folder:
 
 if no errors occur then check HA by link:
 http://xxx.xx.xx.xx:8880/
+<br>
+http://xxx.xx.xx.xx:1936/
 
 reference docker command for debugging:
 #docker ps
